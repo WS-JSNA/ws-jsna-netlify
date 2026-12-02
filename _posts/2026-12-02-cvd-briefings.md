@@ -7,7 +7,7 @@ header:
   overlay_filter: 0.5
 excerpt: "Summary of data on cardiovascular disease overall and cardiovascular related conditions in West Sussex."
 toc: false
-permalink: /updates/gbd-2023-summary/
+permalink: /updates/cvd-briefings-26/
 ---
 
 The Public Health and Social Research Unit have been working on a series of briefings which provide a summary of data on cardiovascular disease overall and cardiovascular related conditions, such as atrial fibrillation and stroke, in West Sussex. 
