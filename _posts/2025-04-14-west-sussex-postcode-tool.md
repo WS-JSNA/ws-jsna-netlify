@@ -17,5 +17,5 @@ This version supersedes previous versions of the tool.
 
 ## Downloads 
 
-[West Sussex Postcode Lookup Tool 2026 (XLSX, 13.3Mb)](/assets/xlsx/Wsx_Postcode_Lookup_Tool.xlsx)
-[Getting Started Guide: Postcode Lookup Tool (PDF, 760Kb)](/assets/pdf/Quick_Start_Guide_Postcode_Tool.pdf)
++ [West Sussex Postcode Lookup Tool 2026 (XLSX, 13.3Mb)](/assets/xlsx/Wsx_Postcode_Lookup_Tool.xlsx)
++ [Getting Started Guide: Postcode Lookup Tool (PDF, 760Kb)](/assets/pdf/Quick_Start_Guide_Postcode_Tool.pdf)
