@@ -24,8 +24,3 @@ The aim of these briefings is to support Public Health colleagues and the public
 
 #### Mortality from cardiovascular disease
 + [Mortality from cardiovascular disease](/assets/pdf/cvd_briefings_26/2026-12-02-cvd-mortality.pdf)
-
-#### Findings from Global Burden of Disease 2023 
-+ [GBD 2023 cardiovascular briefing](/assets/pdf/cvd_briefings_26/2026-12-02-gbd-cvd-briefing.pdf) and [accompanying document with supporting tables](/assets/pdf/cvd_briefings_26/2026-12-02-gbd-cvd-briefing-supplementary-tables.pdf)
-  
-For further information on the Global Burden of Disease study more broadly, [refer to this page which outlines available resources produced by the Research Unit](https://jsna.westsussex.gov.uk/updates/gbd-2023-summary/)
